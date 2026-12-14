@@ -1,9 +1,19 @@
-# VLB Open
+![VLB Open](assets/vlb.svg)
 
-Здесь мы публикуем программы, утилиты и библиотеки с открытым исходным кодом. Каждый проект хранится в отдельной папке вместе с инструкцией по запуску и лицензией.
+[English](README.en.md) · [Предложить идею](https://github.com/vlb2149-create/vlb-open/issues/new) · [Добавить проект](CONTRIBUTING.md)
 
-## Каталог
+## Открытые программы VLB
 
-Пока проектов нет. С первой публикацией здесь появятся ссылка на исходники и краткое описание программы.
+Здесь собраны проекты VLB с исходным кодом, инструкциями и готовыми версиями. У каждой программы свой репозиторий, лицензия и журнал изменений.
 
-[Предложить идею](../../issues/new) · [Как добавить проект](CONTRIBUTING.md)
+### [VLB Lens](https://github.com/vlb2149-create/vlb-lens)　·　v1.0.0
+
+Поиск по заметкам и журналам без подключения к сети. Откройте один HTML-файл, выберите документы и введите запрос. Lens покажет самый подходящий фрагмент каждого файла и подсветит совпадения.
+
+**[Скачать для браузера](https://github.com/vlb2149-create/vlb-lens/releases/latest/download/vlb-lens.html)**　·　[Инструкция](https://github.com/vlb2149-create/vlb-lens/blob/main/README.ru.md)　·　[Исходный код](https://github.com/vlb2149-create/vlb-lens)　·　[Все версии](https://github.com/vlb2149-create/vlb-lens/releases)
+
+[![VLB Lens — поиск по демонстрационным заметкам](https://raw.githubusercontent.com/vlb2149-create/vlb-lens/v1.0.0/preview.png)](https://github.com/vlb2149-create/vlb-lens)
+
+`JavaScript`　`HTML`　`RU / EN`　`MIT`
+
+Для сообщения об ошибке откройте [задачу в VLB Lens](https://github.com/vlb2149-create/vlb-lens/issues/new). Приложите вымышленный пример, на котором можно повторить ошибку.
